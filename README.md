@@ -16,3 +16,22 @@ Primeiro exercício prático desenvolvido após a leitura inicial da UC, utiliza
 
 **Demonstração:**
 <img width="1165" height="812" alt="image" src="https://github.com/user-attachments/assets/02238dcd-b184-4608-8e6e-d9559051419a" />
+
+---
+
+---
+
+### 02. Janela Interativa de Boas-Vindas (`JFrame` + `ActionListener`)
+Aplicação desktop com interface gráfica que captura o nome digitado pelo usuário em um campo de texto e exibe uma mensagem personalizada ao clicar no botão.
+
+**Conceitos aplicados:**
+* Criação de janela principal e componentes (`JFrame`, `JLabel`, `JTextField`, `JButton`)
+* Organização visual com `FlowLayout`
+* Separação da lógica de eventos em classe dedicada (`AcaoBotao implements ActionListener`)
+* Sobrescrita (`@Override`) e implementação do método `actionPerformed` para executar a resposta ao clique
+* Captura de dados com `getText()`
+
+**Demonstração:**
+<img width="830" height="931" alt="image" src="https://github.com/user-attachments/assets/49f0de20-9e88-4edb-ab41-1799f70dfe80" />
+
+
