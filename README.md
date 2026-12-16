@@ -34,4 +34,18 @@ Aplicação desktop com interface gráfica que captura o nome digitado pelo usu�
 **Demonstração:**
 <img width="830" height="931" alt="image" src="https://github.com/user-attachments/assets/49f0de20-9e88-4edb-ab41-1799f70dfe80" />
 
+---
+
+### 03. Calculadora de IMC com Interface Gráfica (`JFrame` + `ActionListener`)
+Evolução do primeiro exercício, transformando a entrada via caixas sequenciais em uma janela única e interativa com múltiplos campos de entrada e botão de ação.
+
+**Conceitos aplicados:**
+* Construção de formulário completo com múltiplos `JLabel` e `JTextField`
+* Separação de responsabilidades entre tela (`ImcTela`) e lógica do evento (`BotaoCalcular`)
+* Captura e conversão de múltiplos dados (`getText()` + `Double.parseDouble()`)
+* Cálculo e classificação condicional com exibição dinâmica via `JOptionPane`
+
+**Demonstração:**
+<img width="873" height="933" alt="image" src="https://github.com/user-attachments/assets/b652bf5f-0e6e-4f80-8728-fe63cb752da8" />
+
 
