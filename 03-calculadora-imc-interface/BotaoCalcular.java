@@ -5,10 +5,6 @@ import java.awt.event.ActionListener;
 import javax.swing.JOptionPane;
 import javax.swing.JTextField;
 
-/**
- *
- * @author Pichau
- */
 class BotaoCalcular implements ActionListener {
     
     private JTextField campoNome;
