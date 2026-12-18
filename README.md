@@ -48,4 +48,22 @@ Evolução do primeiro exercício, transformando a entrada via caixas sequenciai
 **Demonstração:**
 <img width="873" height="933" alt="image" src="https://github.com/user-attachments/assets/b652bf5f-0e6e-4f80-8728-fe63cb752da8" />
 
+---
+
+### 04. Cálculo de Venda com Desconto Condicional (`JFrame` + `JOptionPane`)
+Aplicação desktop para cálculo de vendas que solicita um percentual de desconto via caixa de diálogo apenas quando o valor informado ultrapassa R$ 500,00.
+
+**Conceitos aplicados:**
+* Construção de interface com `JFrame`, `FlowLayout`, `JLabel`, `JTextField` e `JButton`
+* Separação de responsabilidades entre tela (`LojaTela`) e evento (`AcaoBotao implements ActionListener`)
+* Estrutura condicional (`if`) combinando entrada via janela principal e via `JOptionPane.showInputDialog`
+* Conversão de tipos (`Double.parseDouble`) e cálculo percentual
+
+**Demonstração:**
+<img width="848" height="929" alt="image" src="https://github.com/user-attachments/assets/1ffacebb-1ef0-4b3c-a6d9-a6debf8f016c" />
+<img width="973" height="937" alt="image" src="https://github.com/user-attachments/assets/589ee584-4f06-4256-b235-6c7eb8fac4a3" />
+<img width="997" height="938" alt="image" src="https://github.com/user-attachments/assets/bd9a85b7-e833-42fb-8133-e4953e9c6969" />
+
+
+
 
