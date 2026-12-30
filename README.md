@@ -64,6 +64,21 @@ Aplicação desktop para cálculo de vendas que solicita um percentual de descon
 <img width="973" height="937" alt="image" src="https://github.com/user-attachments/assets/589ee584-4f06-4256-b235-6c7eb8fac4a3" />
 <img width="997" height="938" alt="image" src="https://github.com/user-attachments/assets/bd9a85b7-e833-42fb-8133-e4953e9c6969" />
 
+---
 
+### 05. Portal do Aluno (Arquitetura em Camadas + Multi-telas) 🚧 *(Em andamento)*
 
+Aplicação desktop que simula um portal acadêmico, organizada em pacotes (`model` e `telas`) aplicando conceitos de Programação Orientada a Objetos, Tratamento de Exceções e Interface Gráfica no NetBeans.
+
+**Conceitos aplicados até o momento:**
+
+- Organização do projeto em pacotes (`model` com `Aluno` e `ListaAluno`; `telas` com `TelaInicial`, `Cadastro` e `Listagem`)
+- Encapsulamento de dados na classe `Aluno` e armazenamento em memória com `ArrayList` (`ListaAluno`)
+- Navegação entre janelas (`JFrame`) com botões de ação e retorno
+- Construção de formulário de cadastro com `JLabel`, `JTextField`, `JComboBox` e `JButton`
+- Validação de entradas e tratamento de exceções (`try / catch`)
+- *(Próxima etapa)* Implementação da tabela dinâmica (`JTable` + `DefaultTableModel`) na tela `Listagem`
+
+**Demonstração:** 
+<img width="1915" height="1026" alt="Captura de tela 2026-12-29 222302" src="https://github.com/user-attachments/assets/59a9aad0-93c0-4b28-80bc-0dc2918e5aa2" />
 
